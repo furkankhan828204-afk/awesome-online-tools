@@ -3387,6 +3387,14 @@
     "url": "https://pizzacalculator.online/"
   },
   {
+    "name": "US Salary Calculator",
+    "url": "https://salarycalculatorus.com/",
+    "description": "Convert US salary to hourly, daily, weekly, bi-weekly, monthly, and annual pay, with vacation and holiday adjustments included.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
